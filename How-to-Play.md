@@ -1,3 +1,14 @@
+### Contents
+- [Help Book](#help-book)
+- [Vents](#vents)
+- [Costumes](#costumes)
+- [Red Office](#red-office)
+- [Places](#places)
+- [Salvage Animatronics](#salvage-animatronics)
+- [Vixie](#vixie)
+
+---
+
 # Help Book
 The help book is a useful tool for the player. It has all the useful info and commands inside of it.
 
