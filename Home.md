@@ -5,10 +5,4 @@
 1. [Download & Install](./Download-&-Install)
 2. FAQ
 3. [How to Play](./How-to-Play)
-    1. Vents
-    2. Costumes
-    3. Red Office
-    4. Places
-    5. Salvage Animatronics
-    6. Vixie
 4. Credits
