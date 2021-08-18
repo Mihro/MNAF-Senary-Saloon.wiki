@@ -1,6 +1,6 @@
 Welcome to the MNAF-Senary-Saloon wiki!
 
-## Table of Contents
+## Contents
 1. Download & Install
 2. FAQ
 3. How to Play  
