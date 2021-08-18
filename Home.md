@@ -3,6 +3,6 @@
 
 ## Contents
 1. [Download & Install](./Download-&-Install)
-2. FAQ
+2. [FAQ](./FAQ)
 3. [How to Play](./How-to-Play)
 4. Credits
