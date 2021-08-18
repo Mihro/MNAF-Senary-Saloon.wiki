@@ -4,7 +4,7 @@
 - [Download & Install](./Download-&-Install)
     - Download Link
     - Requirements
-    - Install Link
+    - Install World
     - Install Standalone Resource Pack
 - [How to Play](./How-to-Play)
     - Help Book
