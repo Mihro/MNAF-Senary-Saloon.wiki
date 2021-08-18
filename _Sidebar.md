@@ -1,0 +1,22 @@
+- [[Home]]
+    - Contents
+- FAQ
+- [Download & Install](./Download-&-Install)
+    - Download Link
+    - Requirements
+    - Install Link
+    - Install Standalone Resource Pack
+- [How to Play](./How-to-Play)
+    - Help Book
+    - Vents
+    - Costumes
+        - List of Costumes
+    - Red Office
+        - Vents
+        - Door
+        - Jail Cell
+        - CCTV
+    - Places
+    - Salvage Animatronics
+    - Vixie
+- Credits
