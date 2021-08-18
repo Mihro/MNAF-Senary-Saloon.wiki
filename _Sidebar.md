@@ -1,6 +1,6 @@
 - [[Home]]
     - Contents
-- FAQ
+- [FAQ](./FAQ)
 - [Download & Install](./Download-&-Install)
     - Download Link
     - Requirements
